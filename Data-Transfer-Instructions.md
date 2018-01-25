@@ -47,6 +47,8 @@ For example, say we want to store `#0x1111` in `W1` and `0x1000`. 'W1` currently
 
 `mov W1, #0x1111` is an invalid instruction.
 
+*Warning:* To specify that a number is not a memory location, always add the `#-` prefix.
+
 # Application
 Data Transfer Instructions are useful when controlling flags and mapping pins.
 
